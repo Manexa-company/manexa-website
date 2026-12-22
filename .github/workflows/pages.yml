@@ -1,0 +1,57 @@
+name: Website (GitHub Pages)
+
+# Builds the static site and publishes it on GitHub Pages.
+# Runs on every push to main, every night (to show newly published installers), on demand,
+# and when a software build asks for it after publishing an installer (repository_dispatch).
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [downloads-updated]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm ci
+      - name: Read the published installers
+        run: npm run downloads
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Build
+        run: npm run build
+        env:
+          # Your domain, set once in Settings → Secrets and variables → Actions → Variables (SITE_URL).
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,938 @@
+{
+  "_note": "To review (English). {variables} are filled in from src/config/site.ts.",
+  "meta": {
+    "siteName": "Manexa",
+    "home": {
+      "title": "Manexa · Tools to grow your business in Algeria",
+      "description": "Visibility on Google Maps and social media, automated admin, adapted software and a WhatsApp assistant: Manexa gives Algerian businesses the tools to grow."
+    },
+    "software": {
+      "title": "Manexa software · Atelier, POS, Payments",
+      "description": "Manexa Atelier, Manexa POS and Manexa Payments: simple software in Arabic and French, with a free trial version."
+    },
+    "assistant": {
+      "title": "Manexa Assistant · Customer service on WhatsApp, Messenger and Instagram",
+      "description": "An assistant that answers your customers in Darija, Arabic and French with your business information, and hands over to your team when needed."
+    },
+    "contact": {
+      "title": "Contact · Manexa",
+      "description": "Let's talk about your business: WhatsApp, phone or form. Digital check-up for Algerian businesses."
+    },
+    "mentions": {
+      "title": "Legal notice · Manexa",
+      "description": "Legal information about Manexa and the publisher of this website."
+    },
+    "privacy": {
+      "title": "Privacy policy · Manexa",
+      "description": "What data Manexa processes, why, where, for how long, and how to exercise your rights."
+    },
+    "terms": {
+      "title": "Terms of use · Manexa",
+      "description": "Terms of use of the website, the trial software and the Manexa Assistant service."
+    },
+    "deletion": {
+      "title": "Data deletion · Manexa",
+      "description": "How to request the deletion of your data processed by Manexa."
+    },
+    "notFound": {
+      "title": "Page not found · Manexa",
+      "description": "This page does not exist."
+    }
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "services": "Services",
+    "software": "Software",
+    "assistant": "AI assistant",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "main": "Main navigation",
+    "switchTo": "Français",
+    "switchLabel": "Read this page in another language"
+  },
+  "common": {
+    "whatsapp": "WhatsApp",
+    "writeWhatsapp": "Message us on WhatsApp",
+    "call": "Call",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyPhone": "Copy the number",
+    "pause": "Pause",
+    "play": "Play",
+    "pauseAnimation": "Pause the animation",
+    "playAnimation": "Play the animation",
+    "illustration": "Illustration",
+    "example": "Example",
+    "objective": "Goal",
+    "learnMore": "Learn more",
+    "backHome": "Back to home",
+    "updated": "Last updated:",
+    "todo": "To be completed"
+  },
+  "wa": {
+    "diagnostic": "Hello Manexa, I would like a digital check-up for my business.",
+    "general": "Hello Manexa, I would like to talk about my business.",
+    "assistant": "Hello Manexa, I would like to know more about the WhatsApp assistant.",
+    "trial": "Hello Manexa, I would like the trial version of {name}.",
+    "help": "Hello Manexa, I need help installing {name}.",
+    "deletion": "Hello Manexa, I am requesting the deletion of my data. Phone number or Page concerned: ",
+    "service": "Hello Manexa, I am interested in the « {name} » service."
+  },
+  "hero": {
+    "eyebrow": "Tools to grow · Algeria",
+    "h1": [
+      {
+        "t": "Your business, ",
+        "m": false
+      },
+      {
+        "t": "visible",
+        "m": true
+      },
+      {
+        "t": ", ",
+        "m": false
+      },
+      {
+        "t": "organised",
+        "m": true
+      },
+      {
+        "t": " and ",
+        "m": false
+      },
+      {
+        "t": "connected",
+        "m": true
+      },
+      {
+        "t": ".",
+        "m": false
+      }
+    ],
+    "sub": "Manexa gives Algerian shops and businesses the tools to grow: be found online, automate tasks and answer customers better.",
+    "cta1": "Ask for a check-up",
+    "cta2": "Discover our services",
+    "langs": "We speak",
+    "tags": [
+      "Visibility",
+      "Admin",
+      "Software",
+      "Customers"
+    ],
+    "logoAlt": "Manexa logo: connected squares, like tools that work together"
+  },
+  "vision": {
+    "kicker": "Our vision",
+    "intro": "Growing means being found, getting organised, working with the right tools and answering your customers well. These are the obstacles we remove today.",
+    "problems": [
+      {
+        "problem": "Your customers look for you… but can't find you.",
+        "tool": "Digital visibility"
+      },
+      {
+        "problem": "Your days disappear into calculations and paperwork.",
+        "tool": "Admin automation"
+      },
+      {
+        "problem": "Your software doesn't fit the way you work.",
+        "tool": "Software adaptation"
+      },
+      {
+        "problem": "You answer the same questions all day long.",
+        "tool": "WhatsApp and customer automation"
+      }
+    ],
+    "toolLabel": "The tool:",
+    "statementLead": "Our vision:",
+    "statement": "give every Algerian business, even a small one, the digital tools to grow, and add new ones as its needs grow. Simply, and adapted to its reality.",
+    "counters": {
+      "services": "services today",
+      "software": "software products",
+      "languages": "languages: Darija, Arabic, French"
+    },
+    "more": "And more tools are coming, as your needs grow."
+  },
+  "services": {
+    "kicker": "Our services",
+    "title": "Tools for every need, one team to connect them.",
+    "intro": "These are our services today. More will come, with the same idea: simple tools that work together.",
+    "items": [
+      {
+        "id": "visibilite-digitale",
+        "name": "Digital visibility",
+        "desc": "We help businesses improve their online presence and make it easier for customers to find and contact them.",
+        "list": [
+          "Creating and optimising the Google Business Profile listing",
+          "Setting up or optimising professional Instagram / Facebook pages",
+          "Setting up WhatsApp Business",
+          "Creating a digital catalogue",
+          "QR codes for menus, catalogues, contact details, etc.",
+          "A simple showcase website or landing page",
+          "Contact forms and WhatsApp buttons",
+          "Basic visual elements for a professional online presence"
+        ],
+        "example": "",
+        "objective": "Make the business look more professional online and make it easier for customers to find it, contact it and visit it."
+      },
+      {
+        "id": "automatisation-gestion",
+        "name": "Admin automation",
+        "desc": "We simplify repetitive admin tasks and replace manual work with automated tools.",
+        "list": [
+          "Sales tracking",
+          "Stock calculation and tracking",
+          "Invoices and quotes",
+          "Expense tracking",
+          "Customer databases",
+          "Staff pay and commission calculations",
+          "Monthly reports",
+          "Excel / Google Sheets workflows",
+          "Automatic notifications and reminders",
+          "Data entry and document generation"
+        ],
+        "example": "Instead of calculating daily sales and monthly profit by hand, the business enters its operations once and the system produces the calculations and reports automatically.",
+        "objective": "Save time, reduce errors and simplify day-to-day management."
+      },
+      {
+        "id": "adaptation-logiciels",
+        "name": "Software adaptation",
+        "desc": "We adapt software and management tools to the specific needs of each business.",
+        "list": [
+          "Adding or changing features",
+          "Custom reports",
+          "Adapting invoices and documents",
+          "Adding fields or interfaces in Arabic / French",
+          "Connecting printers, barcode scanners and other equipment",
+          "Data import and export",
+          "Changing workflows",
+          "Custom dashboards",
+          "Connecting several tools together",
+          "Adapting the software to the business's internal processes"
+        ],
+        "example": "",
+        "objective": "Instead of forcing customers to change the way they work, we adapt the tool to their real needs."
+      },
+      {
+        "id": "whatsapp-automatisation",
+        "name": "WhatsApp and customer automation",
+        "desc": "We help businesses organise and automate their communication with customers on WhatsApp and other digital channels.",
+        "list": [
+          "Automatic answers to frequent questions",
+          "Product or service catalogues",
+          "Appointment requests",
+          "Order collection",
+          "Customer information forms",
+          "Automatic confirmations and reminders",
+          "Automated FAQ",
+          "Customer follow-up",
+          "Lead collection"
+        ],
+        "example": "A beauty salon lets customers request an appointment on WhatsApp and automatically receive the services, prices, address and confirmation.",
+        "objective": "Answer customers faster and cut down repetitive exchanges."
+      }
+    ],
+    "outro": "Tools that connect, one team by your side.",
+    "illus": {
+      "mapSearch": "bakery near me",
+      "unknownPlace": "Place without information",
+      "placeName": "Ennour Bakery",
+      "placeMeta": "Bakery · Open until 21:00",
+      "rating": "4.8",
+      "reviews": "(126 reviews)",
+      "callBtn": "Call",
+      "waBtn": "WhatsApp",
+      "routeBtn": "Directions",
+      "qr": "Scan the menu",
+      "notebook": "Sales notebook",
+      "table": [
+        "Date",
+        "Product",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "01/11",
+          "Bread",
+          "4 200"
+        ],
+        [
+          "01/11",
+          "Cakes",
+          "6 800"
+        ],
+        [
+          "02/11",
+          "Bread",
+          "4 650"
+        ],
+        [
+          "02/11",
+          "Orders",
+          "12 000"
+        ]
+      ],
+      "total": "Total",
+      "totalValue": "27 650 DA",
+      "report": "Monthly report",
+      "chartLabel": "November sales",
+      "appTitle": "Invoice",
+      "fieldsFr": [
+        "Client",
+        "Article",
+        "Quantité",
+        "Prix"
+      ],
+      "fieldsAr": [
+        "الزبون",
+        "السلعة",
+        "الكمية",
+        "السعر"
+      ],
+      "newField": "Batch no.",
+      "scanner": "Scanner",
+      "printer": "Printer",
+      "salonName": "Yasmine Salon",
+      "chat": [
+        {
+          "from": "client",
+          "text": "Hello, how much is a blow-dry?"
+        },
+        {
+          "from": "bot",
+          "text": "Hello! Blow-dry 1,500 DA, colouring from 4,000 DA. We are open Saturday to Thursday, 9 am – 7 pm."
+        },
+        {
+          "from": "client",
+          "text": "I'd like an appointment on Saturday afternoon."
+        },
+        {
+          "from": "bot",
+          "text": "Done ✅ Saturday at 3 pm, for Lina. The salon will confirm during the day."
+        }
+      ]
+    },
+    "more": "Learn more",
+    "next": "More services coming soon."
+  },
+  "software": {
+    "kicker": "Our software",
+    "title": "Simple software, in Arabic and French.",
+    "intro": "Try it for free. We help you install it and adapt it if needed.",
+    "download": "Download the trial version",
+    "downloadFor": "Download for {platform}",
+    "request": "Ask for the trial version",
+    "learnMore": "Learn more",
+    "version": "Version",
+    "platform": "Platform",
+    "size": "Size",
+    "platforms": {
+      "windows": {
+        "name": "Windows",
+        "requires": "Windows 10 / 11"
+      },
+      "android": {
+        "name": "Android",
+        "requires": "Android 8 or later"
+      }
+    },
+    "sizeUnit": "MB",
+    "apkNote": "On Android, open the downloaded file and allow the installation when the phone asks.",
+    "trialNote": "Free trial version. Need help installing it?",
+    "trialContact": "Contact us.",
+    "demoLabel": "Animated demo",
+    "items": {
+      "atelier": {
+        "promise": "Run your workshop from production to sale.",
+        "features": [
+          "Customer orders",
+          "Raw materials and stock",
+          "Production stages",
+          "Worker tracking",
+          "Sales and invoices"
+        ],
+        "steps": [
+          "New order",
+          "Materials reserved",
+          "Production tracked",
+          "Invoice created"
+        ],
+        "ui": {
+          "title": "Order no. 0142",
+          "client": "Customer: Benali Furniture",
+          "item": "Oak table, 6 seats",
+          "materials": "Materials",
+          "wood": "Oak boards",
+          "stockOk": "In stock",
+          "stages": [
+            "Cutting",
+            "Assembly",
+            "Finishing"
+          ],
+          "invoice": "Invoice",
+          "total": "Total: 85 000 DA"
+        },
+        "more": "For carpentry shops, sewing workshops, manufacturers and craftspeople: follow every order, from reserving materials to the invoice, and know who is working on what."
+      },
+      "pos": {
+        "promise": "A simple, fast till for your shop.",
+        "features": [
+          "Sales and receipts",
+          "Barcode scanner",
+          "Stock management",
+          "Customers",
+          "Daily reports",
+          "Arabic / French interface"
+        ],
+        "steps": [
+          "Scan the product",
+          "Add to the receipt",
+          "Take payment",
+          "Receipt printed"
+        ],
+        "ui": {
+          "title": "Till 1",
+          "search": "Barcode…",
+          "lines": [
+            [
+              "Milk 1 L",
+              "1",
+              "110"
+            ],
+            [
+              "Coffee 250 g",
+              "2",
+              "640"
+            ],
+            [
+              "Sugar 1 kg",
+              "1",
+              "135"
+            ]
+          ],
+          "total": "Total",
+          "totalValue": "885 DA",
+          "pay": "Pay",
+          "cash": "Cash",
+          "given": "Given: 1 000 DA",
+          "change": "Change: 115 DA",
+          "receipt": "Thank you for your visit"
+        },
+        "more": "For grocery stores, shops, pharmacies and stores: take payments quickly, track your stock and see the day's takings at a glance."
+      },
+      "payments": {
+        "promise": "Track credit sales and instalment payments without mistakes.",
+        "features": [
+          "Payment plans",
+          "Collections",
+          "Late payments and reminders",
+          "Receipts",
+          "History per customer"
+        ],
+        "steps": [
+          "Payment plan created",
+          "Payment received",
+          "Reminder sent"
+        ],
+        "ui": {
+          "title": "Payment plan",
+          "client": "Customer: Karim M.",
+          "item": "Fridge · 120 000 DA",
+          "months": [
+            "Nov.",
+            "Dec.",
+            "Jan.",
+            "Feb."
+          ],
+          "amount": "30 000 DA",
+          "paid": "Paid",
+          "due": "Upcoming",
+          "late": "Late",
+          "received": "Payment received",
+          "reminder": "Reminder sent to Karim · December instalment"
+        },
+        "more": "For home appliances, furniture, driving schools and any credit sale: know who owes what, collect without mistakes and send reminders on time."
+      },
+      "tasmim3d": {
+        "promise": "Design your furniture in 3D and print the cutting list for the workshop.",
+        "features": [
+          "Wardrobes, kitchens, TV units, bookcases, desks",
+          "3D view to turn in front of the customer",
+          "Fronts, drawers, shelves and hanging rails",
+          "More than 40 decors and your own colours",
+          "Cutting list and PDF for the workshop",
+          "Windows, Android phone and web browser"
+        ],
+        "steps": [
+          "Choose the furniture",
+          "Set the sizes",
+          "Choose the colours",
+          "PDF for the workshop"
+        ],
+        "ui": {
+          "title": "Bedroom wardrobe",
+          "size": "2.40 × 2.40 m",
+          "tabs": [
+            "Furniture",
+            "Colours",
+            "Cutting"
+          ],
+          "colorLabel": "Fronts",
+          "color": "Natural oak",
+          "cutlist": "Cutting list: 38 parts",
+          "pdf": "Workshop PDF"
+        },
+        "more": "For carpenters, kitchen fitters and furniture makers: design the piece with the customer, show it in 3D, then give the workshop the exact list of boards to cut. 14-day free trial, then a yearly licence for one phone and one computer."
+      }
+    }
+  },
+  "ticker": {
+    "label": "Example activity (illustration)",
+    "events": [
+      "Appointment requested · Sétif · 2 min ago",
+      "Order recorded · Bordj Bou Arreridj · 5 min ago",
+      "Question about prices · Algiers · 6 min ago",
+      "Customer handed over to the team · Oran · 9 min ago",
+      "Invoice generated · Constantine · 12 min ago",
+      "Payment reminder sent · Béjaïa · 15 min ago"
+    ],
+    "bigNumber": "24/7",
+    "bigLabel": "Automatic answers, even at night"
+  },
+  "assistant": {
+    "kicker": "Manexa Assistant",
+    "title": "Manexa Assistant: your customer service on WhatsApp, Messenger and Instagram, even when you're busy.",
+    "tabs": [
+      "WhatsApp",
+      "Messenger",
+      "Instagram"
+    ],
+    "tabsLabel": "Choose the channel",
+    "business": "El Amel Hearing Centre",
+    "businessNote": "Fictional business, for illustration",
+    "online": "Assistant online",
+    "chat": [
+      {
+        "from": "client",
+        "text": "سلام، شحال يسوى البيلان؟",
+        "sub": "Hello, how much is the hearing test?"
+      },
+      {
+        "from": "bot",
+        "text": "وعليكم السلام 👋 البيلان السمعي بـ 2000 دج ويدوم حوالي 30 دقيقة.",
+        "sub": "The hearing test costs 2,000 DA and takes about 30 minutes."
+      },
+      {
+        "from": "client",
+        "text": "نحب ندير rendez-vous نهار السبت",
+        "sub": "I'd like an appointment on Saturday."
+      },
+      {
+        "from": "bot",
+        "text": "مرحبا! عطيني اسمك والوقت اللي يناسبك، والمركز يعيطلك باش يأكد.",
+        "sub": "With pleasure! Give me your name and a time that suits you, and the centre will call you back to confirm."
+      },
+      {
+        "from": "client",
+        "text": "واش تقبلو الكارت الشفاء؟",
+        "sub": "Do you accept the Chifa card?"
+      },
+      {
+        "from": "bot",
+        "text": "سؤال مليح! واحد من الفريق راح يجاوبك في أقرب وقت 🙏",
+        "sub": "Good question! Someone from the team will answer you very soon."
+      }
+    ],
+    "notifTitle": "New customer to call back",
+    "notifBody": "Question about the Chifa card · WhatsApp",
+    "staffPhone": "Team phone",
+    "points": [
+      "Answers in Darija, Arabic and French, 24 hours a day.",
+      "Answers only with your business information: prices, opening hours, address, services.",
+      "Records appointment and order requests, and hands over to you when needed."
+    ],
+    "diagramTitle": "How it works",
+    "diagram": {
+      "input": "Customer message",
+      "inputSub": "WhatsApp, Messenger, Instagram",
+      "core": "Manexa Assistant",
+      "outputs": [
+        "Answer",
+        "Products and prices",
+        "Appointment or order",
+        "Hand-over to your team"
+      ]
+    },
+    "cta": "Discover the assistant"
+  },
+  "requirements": {
+    "title": "What you need to activate the assistant",
+    "items": [
+      "A professional Facebook Page (and a professional Instagram account linked to the Page, if you want Instagram).",
+      "A Meta Business account (Business Manager) in your business's name, ideally verified.",
+      "A WhatsApp number for the business: your current WhatsApp Business number can often be kept.",
+      "A payment method added to your WhatsApp account, because Meta bills some messages directly to the business.",
+      "Your business information: services, prices, opening hours, address, frequent questions.",
+      "Someone on your team to take over conversations when the assistant hands them over."
+    ],
+    "note": "Connecting takes a few clicks from our secure sign-up page: you remain the owner of your accounts and numbers.",
+    "metaPending": "Manexa is being reviewed as a Meta technology provider."
+  },
+  "how": {
+    "title": "How we work",
+    "steps": [
+      {
+        "title": "Check-up",
+        "text": "We look at your online presence and your tools."
+      },
+      {
+        "title": "Proposal",
+        "text": "A clear plan, with only what you need."
+      },
+      {
+        "title": "Set-up",
+        "text": "We install, configure and train your team."
+      },
+      {
+        "title": "Follow-up",
+        "text": "We measure the results and adjust."
+      }
+    ]
+  },
+  "who": {
+    "title": "Who we help",
+    "intro": "Businesses of every size, all over Algeria.",
+    "items": [
+      "Shops",
+      "Restaurants and cafés",
+      "Clinics and practices",
+      "Beauty salons",
+      "Workshops and manufacturers",
+      "Training centres",
+      "Service companies"
+    ],
+    "testimonials": "Testimonials"
+  },
+  "cta": {
+    "title": "Let's talk about your business.",
+    "text": "A first conversation on WhatsApp or by phone to understand your needs.",
+    "phoneLabel": "Phone"
+  },
+  "footer": {
+    "desc": "Tools to help Algerian businesses grow: visibility, admin, software and customer service.",
+    "pages": "Pages",
+    "legal": "Legal information",
+    "contact": "Contact",
+    "follow": "Follow us",
+    "rights": "All rights reserved.",
+    "legalLine": "Manexa is a service operated by {ownerName}, self-employed (auto-entrepreneur), no. {autoEntrepreneurNumber}, tax ID (NIF) {nif}, {address}, {wilaya}, Algeria. Phone {phone}."
+  },
+  "legalNav": {
+    "mentions": "Legal notice",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "deletion": "Data deletion"
+  },
+  "softwarePage": {
+    "title": "Manexa software",
+    "intro": "Software for Algerian shops, workshops and carpenters. Each has a free trial version, in Arabic and French, and can be adapted to the way you work.",
+    "features": "Features",
+    "forWho": "Who is it for?",
+    "adapt": "Need an extra feature, an invoice in your own format or a specific printer? We adapt the software.",
+    "adaptCta": "Ask for an adaptation",
+    "screenshotsNote": "Illustrative preview. Real screenshots coming soon.",
+    "kicker": "Software",
+    "view": "See the software",
+    "others": "Our other software",
+    "all": "All software"
+  },
+  "servicePage": {
+    "kicker": "Service",
+    "listTitle": "What we do",
+    "cta": "Talk about this service on WhatsApp",
+    "others": "Our other services",
+    "all": "All our services"
+  },
+  "assistantPage": {
+    "title": "Manexa Assistant",
+    "lead": "Your customer service on WhatsApp, Messenger and Instagram, even when you're busy.",
+    "whatTitle": "What the assistant does",
+    "what": [
+      {
+        "t": "Answers questions",
+        "d": "Prices, opening hours, address, delivery, services: it answers in Darija, Arabic or French, in the customer's language."
+      },
+      {
+        "t": "Presents your products",
+        "d": "It searches your catalogue and gives the price and availability, without ever making anything up."
+      },
+      {
+        "t": "Takes appointments and orders",
+        "d": "It collects the name, phone number and details, then records the request so you can call the customer back."
+      },
+      {
+        "t": "Hands over to you",
+        "d": "Unknown question, complaint, customer asking for a person: it alerts your team on WhatsApp and pauses."
+      }
+    ],
+    "limitsTitle": "What it doesn't do",
+    "limits": [
+      "It only talks about your business: it politely declines off-topic questions.",
+      "It never makes up prices, opening hours or availability: if the information is missing, it hands over to your team.",
+      "For practices and clinics, it gives no medical advice and offers an appointment instead.",
+      "It only answers customers who wrote to you in the last 24 hours, as WhatsApp, Messenger and Instagram rules require."
+    ],
+    "stepsTitle": "Set-up, step by step",
+    "steps": [
+      "We prepare your information together: services, prices, opening hours, address, frequent questions, catalogue.",
+      "You connect your WhatsApp, Facebook and Instagram accounts from our secure sign-up page.",
+      "You add a payment method to your WhatsApp account.",
+      "We test the assistant with you, then it starts answering your customers.",
+      "Every month, we improve the answers based on real conversations."
+    ],
+    "dataTitle": "Your data",
+    "data": "Your accounts and numbers stay in your name. Access is encrypted. Messages are only used to answer your customers. See our privacy policy.",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Do I keep my current WhatsApp number?",
+        "a": "Often, yes: your WhatsApp Business number can be kept, and you keep using the app on your phone while the assistant answers."
+      },
+      {
+        "q": "Who pays for WhatsApp messages?",
+        "a": "Meta bills some messages directly to your business, through the payment method you add. Replies to customers who wrote to you recently are generally free."
+      },
+      {
+        "q": "What if the assistant doesn't know the answer?",
+        "a": "It tells the customer, alerts your team and pauses that conversation. You take over whenever you want."
+      },
+      {
+        "q": "Can I stop it?",
+        "a": "Yes, at any time. You can also remove access from your own Meta settings."
+      }
+    ]
+  },
+  "contactPage": {
+    "title": "Contact",
+    "intro": "Tell us about your business and what you want to improve. We reply on WhatsApp.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "The fastest way to reach us.",
+    "phoneTitle": "Phone",
+    "emailTitle": "Email",
+    "formTitle": "Write to us",
+    "formNote": "When you send, WhatsApp opens with your message already filled in. Nothing is stored on this website.",
+    "fields": {
+      "name": "Full name",
+      "business": "Business",
+      "wilaya": "Wilaya",
+      "phone": "Phone",
+      "need": "Your need",
+      "message": "Message"
+    },
+    "needs": [
+      "Digital visibility",
+      "Admin automation",
+      "Software adaptation",
+      "WhatsApp and customer automation",
+      "Software",
+      "AI assistant"
+    ],
+    "submit": "Send on WhatsApp",
+    "required": "required",
+    "waIntro": "Hello Manexa,",
+    "mapTitle": "Where to find us",
+    "openMaps": "Open in Google Maps"
+  },
+  "notFound": {
+    "title": "This page does not exist.",
+    "text": "The link may be old or copied incorrectly.",
+    "back": "Back to home"
+  },
+  "legal": {
+    "mentions": {
+      "title": "Legal notice",
+      "sections": [
+        {
+          "h": "Website publisher",
+          "p": [
+            "{legalLine}"
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Phone and WhatsApp: {phone}. Email: {email}."
+          ]
+        },
+        {
+          "h": "Hosting",
+          "p": [
+            "TODO: name, address and contact of the website host."
+          ]
+        },
+        {
+          "h": "Intellectual property",
+          "p": [
+            "The Manexa name, logo, texts and illustrations on this website belong to Manexa. Any reproduction without permission is prohibited."
+          ]
+        },
+        {
+          "h": "Trademarks mentioned",
+          "p": [
+            "WhatsApp, Messenger, Instagram and Facebook are trademarks of Meta Platforms, Inc. They are mentioned only to describe the compatibility of our services. Manexa is not affiliated with or endorsed by Meta."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{legalLine}",
+            "This policy explains what data Manexa processes, why, where, for how long, and how to exercise your rights."
+          ]
+        },
+        {
+          "h": "The website",
+          "p": [
+            "The website sets no advertising or tracking cookies and has no form that stores your data. When you contact us, WhatsApp opens with your message: the conversation takes place on WhatsApp, and we only keep what is needed to answer you."
+          ]
+        },
+        {
+          "h": "The Manexa Assistant service",
+          "p": [
+            "Manexa sets up, for businesses (our \"clients\"), an assistant that answers messages received on their WhatsApp, Messenger and Instagram accounts. To do so, we process:"
+          ],
+          "list": [
+            "the messages that the business's customers send and the assistant's replies;",
+            "the name and the identifier or phone number provided by WhatsApp, Messenger or Instagram;",
+            "the information given during the conversation for an appointment or an order (name, phone, delivery address, details of the request);",
+            "the technical access to the business's accounts (access tokens), stored encrypted."
+          ]
+        },
+        {
+          "h": "Why this data?",
+          "p": [
+            "Only to answer the business's customers, record their appointment or order requests, alert the business's team when a person needs to reply, and improve the assistant's answers for that business. We sell no data and do no targeted advertising."
+          ]
+        },
+        {
+          "h": "Where is it processed?",
+          "p": [
+            "On Manexa's server. To write the replies, the text of the messages is sent to the OpenAI API, which acts as a sub-processor and, under its API terms, does not use it to train its models. Messages also pass through Meta's platforms (WhatsApp, Messenger, Instagram), under their own policies."
+          ]
+        },
+        {
+          "h": "Data controller",
+          "p": [
+            "For the assistant, the client business is the controller of its own customers' data; Manexa acts on its behalf as a processor. For the website and the business relationship with our clients, Manexa is the controller."
+          ]
+        },
+        {
+          "h": "Retention period",
+          "p": [
+            "Conversations and requests are kept {dataRetention}, then deleted. Access to accounts is deleted as soon as the business stops the service or removes access."
+          ]
+        },
+        {
+          "h": "Security",
+          "p": [
+            "Access tokens are encrypted. Access to the server and administration is limited to the Manexa people who need it. Exchanges with the platforms use encrypted connections (HTTPS)."
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can request access to, correction or deletion of your data, or object to its processing, under Algerian law no. 18-07 on the protection of personal data. If you are a customer of a business that uses the assistant, you can contact that business or us directly."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "WhatsApp or phone: {phone}. Email: {email}. See also the \"Data deletion\" page."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "sections": [
+        {
+          "h": "Purpose",
+          "p": [
+            "These terms apply to the use of the Manexa website, the software offered as trial versions and the Manexa Assistant service. {legalLine}"
+          ]
+        },
+        {
+          "h": "Use of the website",
+          "p": [
+            "The website presents Manexa's services. Information is given for guidance and may change. Animations and examples (conversations, activity, example figures) are illustrations."
+          ]
+        },
+        {
+          "h": "Trial software",
+          "p": [
+            "Trial versions are provided free of charge, as is, so you can discover the software. They may be limited in time or in features. We recommend backing up your data regularly. Manexa cannot be held liable for data loss linked to the use of a trial version."
+          ]
+        },
+        {
+          "h": "Manexa Assistant service",
+          "p": [
+            "The client business remains the owner of its WhatsApp, Facebook and Instagram accounts and of its numbers. It provides accurate information (prices, opening hours, services) and appoints someone to take over handed-over conversations. It complies with Meta's terms, in particular the 24-hour window and the ban on using the assistant outside its business. Messages billed by Meta are paid directly by the business. Either party can stop the service at any time; access is then deleted."
+          ]
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "The assistant answers based on the information provided by the business. Manexa does what is needed for the answers to be accurate and hands uncertain questions over to the team, but cannot guarantee that there will never be an error. Final prices and commitments are confirmed by the business."
+          ]
+        },
+        {
+          "h": "Applicable law",
+          "p": [
+            "These terms are governed by Algerian law. TODO: competent court."
+          ]
+        }
+      ]
+    },
+    "deletion": {
+      "title": "Data deletion",
+      "sections": [
+        {
+          "h": "How to request deletion",
+          "p": [
+            "You can request the deletion of the data Manexa processes about you, whether you are a client business or the customer of a business that uses Manexa Assistant."
+          ],
+          "steps": [
+            "Write to us on WhatsApp at {phone} or by email at {email}.",
+            "Give the phone number, Instagram account or Facebook Page concerned (and the name of the business you wrote to, if you are an end customer).",
+            "We check that the request really comes from you (for example with a message from the number concerned).",
+            "We delete the data and confirm the deletion to you."
+          ]
+        },
+        {
+          "h": "Time frame",
+          "p": [
+            "Deletion is done within {deletionDelay} after your request has been verified."
+          ]
+        },
+        {
+          "h": "What is deleted",
+          "p": [
+            "Conversations, appointment and order requests, the names and numbers linked to them and, for a client business, its technical access and configuration. Some information may be kept if the law requires it (for example invoices), only for the legal period."
+          ]
+        },
+        {
+          "h": "Client businesses",
+          "p": [
+            "You can also remove Manexa's access at any time from the settings of your Meta Business account or your Page. We then receive a notification and automatically switch off the assistant."
+          ]
+        }
+      ]
+    }
+  }
+}

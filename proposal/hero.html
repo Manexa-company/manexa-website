@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manexa – aperçu du hero</title>
+<!-- Preview only: in the Astro build, Cairo and Tajawal are downloaded at build time and self-hosted. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+  // preview: ?lang=ar switches copy + direction before first paint
+  window.LANG = new URLSearchParams(location.search).get('lang') === 'ar' ? 'ar' : 'fr';
+  if (LANG === 'ar') { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; }
+</script>
+<style>
+  :root {
+    --navy: #14254a; --deep: #1b417c; --blue: #4d79bf; --blue-2: #3c66b8; --cyan: #4cc2df; --teal: #2a8fa8;
+    --bg: #f5f8fc; --sky: #e3f5fb; --white: #fff;
+    --ink-2: #3b4a66; --line: #dbe3ee; --line-strong: #c9d5e5;
+    --r: 20%;
+    --font-display: "Cairo", system-ui, sans-serif;
+    --font-body: "Tajawal", system-ui, sans-serif;
+    --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--navy); font-family: var(--font-body); font-size: 17px; line-height: 1.6; overflow-x: hidden; }
+  a { color: inherit; }
+  .frame { max-width: 1200px; margin-inline: auto; border-inline: 1px solid var(--line); position: relative; }
+
+  /* header */
+  .site-header { border-bottom: 1px solid var(--line); background: rgba(245,248,252,.92); position: sticky; top: 0; z-index: 5; }
+  .site-header .frame { display: flex; align-items: center; gap: 28px; height: 72px; padding-inline: 32px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand svg { width: 34px; height: 34px; }
+  .brand b { font-family: var(--font-display); font-weight: 800; font-size: 1.45rem; color: var(--blue-2); letter-spacing: -.01em; }
+  nav ul { display: flex; gap: 26px; list-style: none; margin: 0; padding: 0; font-weight: 500; font-size: .98rem; }
+  nav a { text-decoration: none; color: var(--ink-2); }
+  .header-end { margin-inline-start: auto; display: flex; align-items: center; gap: 14px; }
+  .lang { font-weight: 700; font-size: .95rem; text-decoration: none; padding: 6px 10px; border: 1px solid var(--line-strong); border-radius: 8px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-body); font-weight: 700; font-size: 1.02rem; text-decoration: none; border-radius: 12px; padding: 14px 22px; border: 2px solid transparent; line-height: 1.2; }
+  .btn-primary { background: var(--navy); color: #fff; }
+  .btn-primary .chat { color: var(--cyan); }
+  .btn-secondary { border-color: var(--navy); color: var(--navy); background: transparent; }
+  .btn-sm { padding: 9px 14px; font-size: .95rem; border-radius: 10px; }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+
+  /* hero */
+  .hero .frame { display: grid; grid-template-columns: 1.08fr .92fr; }
+  .hero-copy { padding: 76px 48px 72px 56px; border-inline-end: 1px solid var(--line); }
+  [dir=rtl] .hero-copy { padding: 76px 56px 72px 48px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: .92rem; color: var(--deep); background: var(--sky); border-radius: 999px; padding: 6px 14px 6px 8px; }
+  [dir=rtl] .eyebrow { padding: 6px 8px 6px 14px; }
+  .eyebrow i { display: grid; grid-template-columns: 7px 7px; gap: 2px; }
+  .eyebrow i span { width: 7px; height: 7px; border-radius: 2px; }
+  h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.3rem, 4.6vw, 3.9rem); line-height: 1.1; letter-spacing: -.02em; margin: 22px 0 22px; max-width: 15ch; }
+  [dir=rtl] h1 { letter-spacing: 0; line-height: 1.35; max-width: 14ch; }
+  .mark { text-decoration: underline; text-decoration-color: var(--cyan); text-decoration-thickness: .14em; text-underline-offset: .12em; text-decoration-skip-ink: none; }
+  .sub { font-size: 1.2rem; color: var(--ink-2); max-width: 36ch; margin: 0 0 32px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .langs { margin-top: 30px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .95rem; color: var(--ink-2); }
+  .chip { font-family: var(--font-body); font-weight: 700; color: var(--deep); border: 1px solid var(--line-strong); border-radius: 8px; padding: 3px 10px; background: var(--white); }
+
+  /* visual panel: graph paper + logo mark with service labels */
+  .hero-visual { position: relative; display: grid; place-items: center; padding: 48px 32px;
+    background-color: #fbfdff;
+    background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 28px 28px; background-position: -1px -1px; }
+  .stage { position: relative; width: min(100%, 420px); aspect-ratio: 1; }
+  .stage svg.logo { width: 100%; height: 100%; overflow: visible; }
+  .tag { position: absolute; font-family: var(--font-mono); font-size: .78rem; letter-spacing: .02em; color: var(--navy); background: var(--white); border: 1px solid var(--line-strong); border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  [dir=rtl] .tag { font-family: var(--font-body); font-size: .9rem; font-weight: 700; }
+  .tag::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; background: var(--c); margin-inline-end: 7px; vertical-align: 0; }
+  /* the logo never mirrors in RTL, so its labels use physical sides */
+  .t1 { top: -14px; left: 2%; }
+  .t2 { top: -14px; right: 2%; }
+  .t3 { bottom: -14px; left: 2%; }
+  .t4 { bottom: -14px; right: 2%; }
+
+  /* corner square clusters (signature motif) */
+  .cluster { position: absolute; display: grid; grid-template-columns: repeat(3, 12px); gap: 4px; }
+  .cluster span { width: 12px; height: 12px; border-radius: 3px; }
+  .cluster span:empty.o { background: transparent; }
+  .c-tr { inset-block-start: 14px; inset-inline-end: 14px; }
+  .c-bl { inset-block-end: 14px; inset-inline-start: 14px; }
+
+  /* segmented divider */
+  .seg { display: flex; height: 4px; }
+  .seg span { flex: 1; }
+  .below { height: 120px; border-inline: 1px solid var(--line); max-width: 1200px; margin-inline: auto; border-top: 1px solid var(--line); }
+
+  @media (max-width: 960px) { nav { display: none; } }
+  @media (max-width: 767px) {
+    body { font-size: 16px; }
+    .site-header .frame { padding-inline: 16px; height: 64px; gap: 12px; }
+    .header-end .btn { display: none; }
+    .frame { border-inline: 0; }
+    .hero .frame { grid-template-columns: 1fr; }
+    .hero-copy, [dir=rtl] .hero-copy { padding: 40px 16px 36px; border-inline-end: 0; border-bottom: 1px solid var(--line); }
+    h1 { font-size: 2.15rem; }
+    [dir=rtl] h1 { font-size: 2.05rem; }
+    .sub { font-size: 1.08rem; }
+    .actions .btn { flex: 1 1 100%; justify-content: center; }
+    .hero-visual { padding: 40px 16px; }
+    .stage { width: min(100%, 250px); }
+    .tag { font-size: .7rem; }
+    .c-tr { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="frame">
+    <a class="brand" href="#" aria-label="Manexa">
+      <svg viewBox="-2 -2 104 104" aria-hidden="true"><use href="#mark"/></svg>
+      <b>Manexa</b>
+    </a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#" data-i="nav1">Services</a></li>
+      <li><a href="#" data-i="nav2">Logiciels</a></li>
+      <li><a href="#" data-i="nav3">Assistant IA</a></li>
+      <li><a href="#" data-i="nav4">Contact</a></li>
+    </ul></nav>
+    <div class="header-end">
+      <a class="lang" href="#" data-i="lang" lang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm" href="#"><span data-i="wa">WhatsApp</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="frame">
+      <div class="hero-copy">
+        <span class="eyebrow"><i aria-hidden="true"><span style="background:#4d79bf"></span><span style="background:#1b417c"></span><span style="background:#1b417c"></span><span style="background:#4cc2df"></span></i><span data-i="eyebrow">Agence digitale · Algérie</span></span>
+        <h1 data-i="h1" data-html>Votre entreprise, <span class="mark">visible</span>, <span class="mark">organisée</span> et <span class="mark">connectée</span>.</h1>
+        <p class="sub" data-i="sub">Manexa aide les commerces et les entreprises algériennes à être trouvés en ligne, à automatiser leurs tâches et à mieux répondre à leurs clients.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/213699977728?text=Bonjour%20Manexa%2C%20je%20voudrais%20un%20diagnostic%20digital." rel="noopener">
+            <svg class="chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+            <span data-i="cta1">Demander un diagnostic</span>
+          </a>
+          <a class="btn btn-secondary" href="#services"><span data-i="cta2">Découvrir nos services</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+        <p class="langs"><span data-i="langs">Nous parlons</span> <span class="chip">Darija</span><span class="chip" lang="ar">العربية</span><span class="chip">Français</span></p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="cluster c-tr" aria-hidden="true">
+          <span style="background:#4cc2df"></span><span></span><span style="background:#4d79bf"></span>
+          <span></span><span style="background:#1b417c"></span><span style="background:#2a8fa8"></span>
+        </div>
+        <div class="cluster c-bl" aria-hidden="true">
+          <span style="background:#1b417c"></span><span style="background:#4cc2df"></span><span></span>
+          <span></span><span style="background:#4d79bf"></span><span></span>
+        </div>
+        <div class="stage">
+          <svg class="logo" viewBox="-2 -2 104 104" role="img" aria-label="Logo Manexa : quatre carrés reliés">
+            <defs>
+              <g id="mark">
+                <rect id="bar-top"    x="40" y="18.8" width="20" height="4.3" fill="#2a5594"/>
+                <rect id="bar-left"   x="18.7" y="40" width="4.3" height="20" fill="#1b417c"/>
+                <rect id="bar-right"  x="77"  y="40" width="4.3" height="20" fill="#2a8fa8"/>
+                <rect id="bar-bottom" x="40" y="77"  width="20" height="4.3" fill="#2a8fa8"/>
+                <rect id="sq-tl" x="0"  y="0"  width="42" height="42" rx="8.4" fill="#4d79bf"/>
+                <rect id="sq-tr" x="58" y="0"  width="42" height="42" rx="8.4" fill="#1b417c"/>
+                <rect id="sq-bl" x="0"  y="58" width="42" height="42" rx="8.4" fill="#1b417c"/>
+                <rect id="sq-br" x="58" y="58" width="42" height="42" rx="8.4" fill="#4cc2df"/>
+                <circle id="dot" cx="50" cy="50" r="6.2" fill="#3c66b8"/>
+              </g>
+            </defs>
+            <use href="#mark"/>
+          </svg>
+          <span class="tag t1" style="--c:#4d79bf" data-i="s1">Visibilité</span>
+          <span class="tag t2" style="--c:#1b417c" data-i="s2">Gestion</span>
+          <span class="tag t3" style="--c:#1b417c" data-i="s3">Logiciels</span>
+          <span class="tag t4" style="--c:#4cc2df" data-i="s4">Clients</span>
+        </div>
+      </div>
+    </div>
+    <div class="seg" aria-hidden="true"><span style="background:#14254a"></span><span style="background:#4d79bf"></span><span style="background:#4cc2df"></span><span style="background:#2a8fa8"></span></div>
+  </section>
+  <div class="below" id="services"></div>
+</main>
+
+<script>
+  const AR = {
+    nav1: "الخدمات", nav2: "البرامج", nav3: "المساعد الذكي", nav4: "اتصل بنا", lang: "Français", wa: "واتساب",
+    eyebrow: "وكالة رقمية · الجزائر",
+    h1: 'مؤسستك <span class="mark">ظاهرة</span> و<span class="mark">منظَّمة</span> و<span class="mark">متصلة</span>.',
+    sub: "تساعد Manexa المحلات والمؤسسات الجزائرية على الظهور على الإنترنت، وأتمتة مهامها اليومية، والرد على زبائنها بشكل أفضل.",
+    cta1: "اطلب تشخيصًا", cta2: "اكتشف خدماتنا", langs: "نتحدث",
+    s1: "الظهور الرقمي", s2: "التسيير", s3: "البرامج", s4: "الزبائن",
+  };
+  if (LANG === 'ar') {
+    document.querySelectorAll('[data-i]').forEach(el => {
+      const v = AR[el.dataset.i]; if (!v) return;
+      if (el.hasAttribute('data-html')) el.innerHTML = v; else el.textContent = v;
+    });
+    document.querySelector('.lang').lang = 'fr';
+  }
+
+  // Load animation (GSAP in the real build). Final state is the HTML default: if JS fails, the logo is simply there.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const svg = document.querySelector('.stage svg.logo');
+    const mark = svg.querySelector('#mark');
+    const inst = mark.cloneNode(true); inst.removeAttribute('id');
+    inst.querySelectorAll('[id]').forEach(n => { n.dataset.part = n.id; n.removeAttribute('id'); });
+    svg.querySelector('use').replaceWith(inst);
+    const rtl = document.dir === 'rtl' ? -1 : 1;
+    const from = { 'sq-tl': [-60, -40, -18], 'sq-tr': [70, -55, 22], 'sq-bl': [-75, 45, 15], 'sq-br': [55, 60, -24] };
+    const part = n => inst.querySelector(`[data-part="${n}"]`);
+    Object.entries(from).forEach(([n, [x, y, r]], i) => {
+      const el = part(n); el.style.transformBox = 'fill-box'; el.style.transformOrigin = 'center';
+      el.animate([{ transform: `translate(${x * rtl}px, ${y}px) rotate(${r}deg) scale(.6)`, opacity: 0 }, { transform: 'none', opacity: 1 }],
+        { duration: 650, delay: i * 70, easing: 'cubic-bezier(.2,.9,.25,1.15)', fill: 'backwards' });
+    });
+    [['bar-top', 'X'], ['bar-right', 'Y'], ['bar-bottom', 'X'], ['bar-left', 'Y']].forEach(([n, ax], i) => {
+      const el = part(n); el.style.transformBox = 'fill-box'; el.style.transformOrigin = ax === 'X' ? (rtl > 0 ? 'left' : 'right') : 'top';
+      el.animate([{ transform: `scale${ax}(0)` }, { transform: `scale${ax}(1)` }], { duration: 260, delay: 720 + i * 60, easing: 'ease-out', fill: 'backwards' });
+    });
+    const dot = part('dot'); dot.style.transformBox = 'fill-box'; dot.style.transformOrigin = 'center';
+    dot.animate([{ transform: 'scale(0)' }, { transform: 'scale(1.35)' }, { transform: 'scale(1)' }], { duration: 300, delay: 1000, easing: 'ease-out', fill: 'backwards' });
+  }
+</script>
+</body>
+</html>

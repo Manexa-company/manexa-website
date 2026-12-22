@@ -1,0 +1,30 @@
+{
+  "name": "manexa-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "downloads": "node tools/downloads.mjs",
+    "build": "next build",
+    "preview": "python3 -m http.server 4173 -d out",
+    "check": "node tools/check-overflow.mjs http://localhost:4173 360",
+    "shots": "POSITIONS=top,#services+600,#assistant+1200 node tools/shots.mjs http://localhost:4173 screenshots",
+    "og": "node tools/og.mjs",
+    "todos": "node tools/todos.mjs",
+    "lint:types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.27",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  }
+}
