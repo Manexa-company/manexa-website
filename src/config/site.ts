@@ -63,6 +63,13 @@ export const site = {
   analytics: null as null | { src: string; domain: string },
 } as const;
 
+/** Sub-folder of the site ("" at the root of a domain). Next adds it to <Link> and assets; plain <a> use withBase(). */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+export function withBase(href: string): string {
+  return href.startsWith("/") ? `${BASE_PATH}${href}` : href;
+}
+
 export function waLink(message: string): string {
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
 }

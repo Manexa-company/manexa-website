@@ -1,6 +1,7 @@
 "use client";
 
 import type { MouseEvent } from "react";
+import { withBase } from "@/config/site";
 
 /**
  * Plain link to the same page in the other language. With JavaScript, it also keeps
@@ -17,11 +18,11 @@ export function LangSwitch({ href, label, short, lang }: { href: string; label: 
     }
     if (current && current !== "main") {
       e.preventDefault();
-      window.location.href = `${href}#${current}`;
+      window.location.href = `${withBase(href)}#${current}`;
     }
   }
   return (
-    <a className="lang-link" href={href} hrefLang={lang} lang={lang} aria-label={label} title={label} onClick={onClick}>
+    <a className="lang-link" href={withBase(href)} hrefLang={lang} lang={lang} aria-label={label} title={label} onClick={onClick}>
       <span className="lang-full">{label}</span>
       <span className="lang-short" aria-hidden="true">{short}</span>
     </a>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { LogoMark } from "@/components/brand/Logo";
 import { fill, getDict, LANG_NAMES, otherLocales, path, type Locale } from "@/i18n";
-import { cityLine, isTodo, site } from "@/config/site";
+import { cityLine, isTodo, site, withBase } from "@/config/site";
 
 function Maybe({ value, href }: { value: string; href?: string }) {
   if (isTodo(value)) return <span className="todo">{value}</span>;
@@ -30,7 +30,7 @@ export function Footer({ locale }: { locale: Locale }) {
               <li><Link href={path(locale, "assistant")}>{d.nav.assistant}</Link></li>
               <li><Link href={path(locale, "contact")}>{d.nav.contact}</Link></li>
               {otherLocales(locale).map((l) => (
-                <li key={l}><a href={path(l, "home")} hrefLang={l} lang={l}>{LANG_NAMES[l].name}</a></li>
+                <li key={l}><a href={withBase(path(l, "home"))} hrefLang={l} lang={l}>{LANG_NAMES[l].name}</a></li>
               ))}
             </ul>
           </div>

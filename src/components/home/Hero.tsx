@@ -2,7 +2,7 @@ import { LogoMark, LOGO_COLORS } from "@/components/brand/Logo";
 import { Cluster, SegmentDivider } from "@/components/brand/Motifs";
 import { Icon } from "@/components/ui/Icon";
 import { getDict, path, type Locale } from "@/i18n";
-import { waLink } from "@/config/site";
+import { waLink, withBase } from "@/config/site";
 
 const TAG_COLORS = [LOGO_COLORS.tl, LOGO_COLORS.tr, LOGO_COLORS.bl, LOGO_COLORS.br];
 
@@ -28,7 +28,7 @@ export function Hero({ locale }: { locale: Locale }) {
                 <Icon name="chat" className="ico-accent" />
                 {d.hero.cta1}
               </a>
-              <a className="btn btn-secondary" href={path(locale, "home", "services")}>
+              <a className="btn btn-secondary" href={withBase(path(locale, "home", "services"))}>
                 {d.hero.cta2}
                 <Icon name="arrowDown" />
               </a>

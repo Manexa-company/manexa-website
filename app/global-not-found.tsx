@@ -6,13 +6,14 @@ import { LogoMark } from "@/components/brand/Logo";
 import fr from "@/i18n/fr.json";
 import ar from "@/i18n/ar.json";
 import en from "@/i18n/en.json";
+import { withBase } from "@/config/site";
 
 // One 404 for the whole site, in French, English and Arabic (three root layouts). Exported as out/404.html.
 export const metadata: Metadata = {
   title: `${fr.meta.notFound.title} · ${ar.meta.notFound.title}`,
   description: fr.meta.notFound.description,
   robots: { index: false },
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: withBase("/favicon.svg") },
 };
 
 export default function GlobalNotFound() {
@@ -33,9 +34,9 @@ export default function GlobalNotFound() {
               <p>{ar.notFound.text}</p>
             </div>
             <div className="btn-row">
-              <a className="btn btn-primary" href="/">{fr.notFound.back}</a>
-              <a className="btn btn-secondary" href="/en/" lang="en">{en.notFound.back}</a>
-              <a className="btn btn-secondary" href="/ar/" lang="ar">{ar.notFound.back}</a>
+              <a className="btn btn-primary" href={withBase("/")}>{fr.notFound.back}</a>
+              <a className="btn btn-secondary" href={withBase("/en/")} lang="en">{en.notFound.back}</a>
+              <a className="btn btn-secondary" href={withBase("/ar/")} lang="ar">{ar.notFound.back}</a>
             </div>
           </div>
         </main>

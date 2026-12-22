@@ -4,7 +4,7 @@ import { join } from "node:path";
 import fr from "./fr.json";
 import ar from "./ar.json";
 import en from "./en.json";
-import { site } from "@/config/site";
+import { site, withBase } from "@/config/site";
 
 export type Locale = "fr" | "ar" | "en";
 export type Dict = typeof fr;
@@ -111,7 +111,7 @@ export function metaFor(locale: Locale, paths: Record<Locale, string>, title: st
       images: [{ url: og, width: 1200, height: 630, alt: title }],
     },
     twitter: { card: "summary_large_image", title, description, images: [og] },
-    icons: { icon: "/favicon.svg" },
+    icons: { icon: withBase("/favicon.svg") },
   };
 }
 
